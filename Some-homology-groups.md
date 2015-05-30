@@ -434,14 +434,10 @@ This page contains the calculations of some homology groups.
 296 | Z<sup>2</sup> | Z<sup>10</sup>x(Z<sub>2</sub>)<sup>2</sup> | Z<sup>56</sup>x(Z<sub>2</sub>)<sup>6</sup> | 
 297 | Z<sup>2</sup> | Z<sup>10</sup>xZ<sub>2</sub> | Z<sup>56</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
 298 | Z<sup>2</sup> | Z<sup>10</sup>xZ<sub>2</sub> | Z<sup>56</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
-299
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | sq\
-uare-free |
+299 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | square-free |
 300 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>7</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 301 | Z<sup>4</sup> | Z<sup>18</sup> | Z<sup>88</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
-302
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | sq\
-uare-free |
+302 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | square-free |
 303 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>7</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 304 | Z<sup>3</sup> | Z<sup>14</sup>xZ<sub>2</sub> | Z<sup>72</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
 305 | Z<sup>3</sup> | Z<sup>14</sup> | Z<sup>72</sup>xZ<sub>2</sub> | 
@@ -451,9 +447,7 @@ uare-free |
 309 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>8</sup>xZ<sub>4</sub> | 
 310 | Z<sup>4</sup> | Z<sup>18</sup> | Z<sup>88</sup>x(Z<sub>2</sub>)<sup>2</sup> | square-free |
 311 | Z<sup>4</sup> | Z<sup>18</sup>xZ<sub>2</sub> | Z<sup>88</sup>x(Z<sub>2</sub>)<sup>6</sup> | 
-312
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>7</sup>x(Z<sub>4</sub>)<sup>2</sup> | sq\
-uare-free |
+312 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>7</sup>x(Z<sub>4</sub>)<sup>2</sup> | square-free |
 313 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | 
 314 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>7</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 315 | Z<sup>3</sup> | Z<sup>12</sup>xZ<sub>2</sub> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>5</sup>xZ<sub>4</sub> | 
@@ -631,8 +625,7 @@ uare-free |
 487 | Z<sup>3</sup> | Z<sup>12</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>5</sup> | 
 488 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>2</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>8</sup> | 
 489 | Z<sup>2</sup> | Z<sup>7</sup> | Z<sup>29</sup>x(Z<sub>2</sub>)<sup>3</sup> | 
-490
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
+490 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 491 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>6</sup>x(Z<sub>4</sub>)<sup>3</sup> | 
 492 | Z<sup>3</sup> | Z<sup>14</sup>xZ<sub>2</sub> | Z<sup>72</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
 493 | Z<sup>2</sup> | Z<sup>7</sup>xZ<sub>2</sub> | Z<sup>29</sup>x(Z<sub>2</sub>)<sup>4</sup>xZ<sub>4</sub> | 
@@ -649,8 +642,7 @@ uare-free |
 504 | Z<sup>2</sup> | Z<sup>7</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>29</sup>x(Z<sub>2</sub>)<sup>8</sup>xZ<sub>4</sub> | 
 505 | Z<sup>2</sup> | Z<sup>9</sup> | Z<sup>44</sup>xZ<sub>2</sub> | 
 506 | Z<sup>2</sup> | Z<sup>9</sup> | Z<sup>44</sup>xZ<sub>2</sub> | 
-507
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
+507 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 508 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>60</sup>x(Z<sub>2</sub>)<sup>6</sup> | 
 509 | Z<sup>3</sup> | Z<sup>12</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>5</sup> | 
 510 | Z<sup>3</sup> | Z<sup>12</sup> | Z<sup>60</sup>x(Z<sub>2</sub>)<sup>2</sup> | 
@@ -661,8 +653,7 @@ uare-free |
 515 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>9</sup> | 
 516 | Z<sup>2</sup> | Z<sup>7</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>32</sup>x(Z<sub>2</sub>)<sup>11</sup> | 
 517 | Z<sup>2</sup> | Z<sup>7</sup>x(Z<sub>2</sub>)<sup>2</sup> | Z<sup>32</sup>x(Z<sub>2</sub>)<sup>5</sup> | 
-518
-  | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
+518 | Z<sup>3</sup> | Z<sup>12</sup>x(Z<sub>2</sub>)<sup>4</sup> | Z<sup>54</sup>x(Z<sub>2</sub>)<sup>11</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 519 | Z<sup>3</sup> | Z<sup>14</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>72</sup>x(Z<sub>2</sub>)<sup>10</sup> | 
 520 | Z<sup>2</sup> | Z<sup>7</sup>xZ<sub>4</sub> | Z<sup>29</sup>x(Z<sub>2</sub>)<sup>3</sup>x(Z<sub>4</sub>)<sup>2</sup> | 
 521 | Z<sup>2</sup> | Z<sup>8</sup>x(Z<sub>2</sub>)<sup>3</sup> | Z<sup>38</sup>x(Z<sub>2</sub>)<sup>9</sup> | 
